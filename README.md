@@ -63,6 +63,7 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 ### 20 December 2026
 
 *   **Phone app:** in screen share you can now pinch to zoom in on any part of the PC screen and drag with two fingers to move around; the view no longer jumps back to the mouse.
+*   **Linux:** screen sharing no longer stays blank when the screen cannot be read the usual way (seen on Arch/Garuda), and on Hyprland the first tap after plugging in a monitor lands where you touched. Windows, Linux and Mac programs rebuilt.
 *   **All files refreshed:** the Windows, Linux and Mac programs and the iPhone app are also rebuilt from today's code.
 
 ### 26 November 2026
