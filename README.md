@@ -60,6 +60,10 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 
 ## What's new
 
+### 20 December 2026
+
+*   **Phone app:** in screen share you can now pinch to zoom in on any part of the PC screen and drag with two fingers to move around; the view no longer jumps back to the mouse.
+
 ### 26 November 2026
 
 *   **Linux on Hyprland and Sway, several monitors:** with more than one monitor the cursor could land in the wrong place, because the program could take another monitor for the first one, and the picture and the taps then belonged to different monitors. They now always use the same monitor, the top-left one. Plugging a monitor in or out while the program runs is picked up too. Tested automatically on Sway with two monitors.
