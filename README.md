@@ -6,14 +6,14 @@ Omni Control is a remote management application that lets you control and monito
 
 | File | Install on |
 |---|---|
-| [OmniControl.apk](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl.apk) | Android phone |
-| [OmniControl.ipa](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl.ipa) | iPhone, iOS 15.5 or newer, **beta** (see "Installing on an iPhone" below) |
-| [OmniControl.exe](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl.exe) | Windows PC |
-| [OmniControl-linux-x64.tar.gz](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl-linux-x64.tar.gz) | Linux PC: Ubuntu 22.04 or newer, Linux Mint 21 or newer, Debian 12, Pardus 23, Arch Linux and systems built on it (Garuda, Manjaro...) |
-| [OmniControl-mac-AppleSilicon.zip](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl-mac-AppleSilicon.zip) | Mac with an Apple chip (M1, M2, M3...), **beta** |
-| [OmniControl-mac-Intel.zip](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl-mac-Intel.zip) | Mac with an Intel processor, **beta** |
+| [OmniControl.apk](https://github.com/ufuksagcan/omni-control/releases/latest/download/OmniControl.apk) | Android phone |
+| [OmniControl.ipa](https://github.com/ufuksagcan/omni-control/releases/latest/download/OmniControl.ipa) | iPhone, iOS 15.5 or newer, **beta** (see "Installing on an iPhone" below) |
+| [OmniControl.exe](https://github.com/ufuksagcan/omni-control/releases/latest/download/OmniControl.exe) | Windows PC |
+| [OmniControl-linux-x64.tar.gz](https://github.com/ufuksagcan/omni-control/releases/latest/download/OmniControl-linux-x64.tar.gz) | Linux PC: Ubuntu 22.04 or newer, Linux Mint 21 or newer, Debian 12, Pardus 23, Arch Linux and systems built on it (Garuda, Manjaro...) |
+| [OmniControl-mac-AppleSilicon.zip](https://github.com/ufuksagcan/omni-control/releases/latest/download/OmniControl-mac-AppleSilicon.zip) | Mac with an Apple chip (M1, M2, M3...), **beta** |
+| [OmniControl-mac-Intel.zip](https://github.com/ufuksagcan/omni-control/releases/latest/download/OmniControl-mac-Intel.zip) | Mac with an Intel processor, **beta** |
 
-Clicking a file name downloads it.
+Clicking a file name downloads it from the newest release. All versions are on the [Releases page](https://github.com/ufuksagcan/omni-control/releases).
 
 Install the app on your phone and the program on your computer, then connect with the QR code or the password the computer shows.
 
