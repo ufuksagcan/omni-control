@@ -24,7 +24,8 @@ Install the app on your phone and the program on your computer, then connect wit
 *   **Remote Screen & Touchpad:** watch your computer's screen live with zoom and the mouse pointer, tap the picture to click there, or use the phone as a touchpad (two-finger scroll and right click, hold to drag).
 *   **Keyboard:** type in any language, emoji included, and send common shortcuts.
 *   **Media Controls:** play, pause and skip in your media players.
-*   **Files and Apps:** browse the computer's folders, send files both ways, open apps and pinned shortcuts.
+*   **Files and Apps:** browse the computer's folders, send files both ways, schedule file tasks, open apps and pinned shortcuts.
+*   **Several Computers:** keep all your computers in one list and switch between them.
 
 ## Running on Linux
 
@@ -59,6 +60,17 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 *   **Mobile:** Android (APK provided), iPhone (beta, installed with Sideloadly).
 
 ## What's new
+
+### 21 December 2026
+
+*   **Direct internet connection:** away from home the phone and the PC now talk to each other directly. The server only helps them find each other, and carries the connection on networks where a direct link is impossible. Files over a direct link have no size limit; through the server a file can be up to 50 MB and screen sharing up to 10 minutes a day (Settings > Quota shows this).
+*   **Running tasks in a bubble:** files being sent or downloaded, virus scans and updates on the PC show in a small bubble at the top of the phone screen, and a scan's result always arrives. Virus scan now also works on Linux and Mac when ClamAV is installed.
+*   **Scheduled file tasks:** when a download finishes on the PC, or at a time you choose, files go to the phone or to another folder by themselves (File transfer > Scheduled tasks).
+*   **New folder browser:** sizes, dates and free disk space, with a new look.
+*   **Several monitors:** a button in screen share switches between the PC's monitors.
+*   **Themes:** ten ready-made color themes, and "PC colors", which follows the computer's own colors.
+*   **My devices:** switch between your computers with one tap, rename or forget them, and see which phones may use a computer.
+*   Use the new phone app together with the new computer program; with an older one some of these do not appear.
 
 ### 20 December 2026
 
