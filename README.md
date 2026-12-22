@@ -71,7 +71,7 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 *   **Themes:** ten ready-made color themes, and "PC colors", which follows the computer's own colors.
 *   **My devices:** switch between your computers with one tap, rename or forget them, and see which phones may use a computer.
 *   **Computer program:** ready-made themes for its window, the phone app's colors can be picked on the computer (Settings > Phone color), and resetting the trusted devices asks for confirmation first.
-*   The point above is in the Windows program for now. The Linux, Mac and iPhone files have everything else from this update and are refreshed next.
+*   The Windows, Linux and Mac (Intel) programs and the Android app are built from the newest code. The Mac (Apple chip) and iPhone files are one day older: they have the big update, but not the computer program changes in the point above.
 *   Use the new phone app together with the new computer program; with an older one some of these do not appear.
 
 ### 20 December 2026
