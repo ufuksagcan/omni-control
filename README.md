@@ -61,7 +61,7 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 
 ## What's new
 
-### 21 December 2026
+### 22 December 2026
 
 *   **Direct internet connection:** away from home the phone and the PC now talk to each other directly. The server only helps them find each other, and carries the connection on networks where a direct link is impossible. Files over a direct link have no size limit; through the server a file can be up to 50 MB and screen sharing up to 10 minutes a day (Settings > Quota shows this).
 *   **Running tasks in a bubble:** files being sent or downloaded, virus scans and updates on the PC show in a small bubble at the top of the phone screen, and a scan's result always arrives. Virus scan now also works on Linux and Mac when ClamAV is installed.
@@ -70,6 +70,7 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 *   **Several monitors:** a button in screen share switches between the PC's monitors.
 *   **Themes:** ten ready-made color themes, and "PC colors", which follows the computer's own colors.
 *   **My devices:** switch between your computers with one tap, rename or forget them, and see which phones may use a computer.
+*   **Computer program:** ready-made themes for its window, the phone app's colors can be picked on the computer (Settings > Phone color), and resetting the trusted devices asks for confirmation first.
 *   Use the new phone app together with the new computer program; with an older one some of these do not appear.
 
 ### 20 December 2026
