@@ -61,6 +61,13 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 
 ## What's new
 
+### 22 December 2026 (evening): the Android app gets its permanent Google Play identity
+
+*   **Uninstall the old app once:** the Android app now has its permanent identity for Google Play and its own signature, so Android treats it as a new app. It installs next to the old "Omni Control" instead of updating it. After the new one works, uninstall the old one. Saved computers and passwords do not move over: sign in with your account, or connect once more with the QR code or the password.
+*   **Delete account:** the account window has a "Delete account" button. After your password it deletes the account and its list of computers and phones for good.
+*   Fewer storage permissions: only old Android versions still ask for them.
+*   Only the Android app changed in this update; the computer programs stay as they were this morning.
+
 ### 22 December 2026
 
 *   **Direct internet connection:** away from home the phone and the PC now talk to each other directly. The server only helps them find each other, and carries the connection on networks where a direct link is impossible. Files over a direct link have no size limit; through the server a file can be up to 50 MB and screen sharing up to 10 minutes a day (Settings > Quota shows this).
