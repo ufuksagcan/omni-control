@@ -66,6 +66,7 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 *   **Uninstall the old app once:** the Android app now has its permanent identity for Google Play and its own signature, so Android treats it as a new app. It installs next to the old "Omni Control" instead of updating it. After the new one works, uninstall the old one. Saved computers and passwords do not move over: sign in with your account, or connect once more with the QR code or the password.
 *   **Delete account:** the account window has a "Delete account" button. After your password it deletes the account and its list of computers and phones for good.
 *   Fewer storage permissions: only old Android versions still ask for them.
+*   **Privacy policy:** Settings has a "Privacy policy" row that opens [omnicontrol.app/privacy.html](https://omnicontrol.app/privacy.html).
 *   Only the Android app changed in this update; the computer programs stay as they were this morning.
 
 ### 22 December 2026
