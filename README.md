@@ -1,5 +1,7 @@
 # Omni Control
 
+**Website: [omnicontrol.app](https://omnicontrol.app)** | **Google Play:** coming soon
+
 Omni Control is a remote management application that lets you control and monitor your computer directly from your phone.
 
 ## Download
