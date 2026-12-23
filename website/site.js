@@ -3,6 +3,11 @@ const $=s=>document.querySelector(s), scene=$('.scene');
 
 // Marks the visitor's own system in the download list and points the main button at it.
 const ua=navigator.userAgent, os=/Android/.test(ua)?'android':/iPhone|iPad/.test(ua)?'ios':/Windows/.test(ua)?'windows':/Mac/.test(ua)?'mac':/Linux|X11/.test(ua)?'linux':'';
+const langs=$('.langs');
+if(langs){
+  document.addEventListener('click',e=>{ if(!langs.contains(e.target)) langs.open=false; });
+  langs.addEventListener('keydown',e=>{ if(e.key==='Escape'){ langs.open=false; langs.querySelector('summary').focus(); } });
+}
 const mine=os&&$('#get-'+os);
 if(mine){ mine.classList.add('you'); }
 
