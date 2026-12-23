@@ -1,0 +1,6 @@
+# The website omnicontrol.app: Netlify publishes the website folder whenever it changes on main.
+# The files in it are built from website/ in the source code repository; don't edit them here.
+[build]
+  base = "website"
+  publish = "."
+  command = ""
