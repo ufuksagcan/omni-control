@@ -63,6 +63,13 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 
 ## What's new
 
+### 23 December 2026: everything in 22 languages
+
+*   **All texts in all 22 languages:** the account, tour, themes, files and scheduled task windows used to be in English in 20 of them. Many older words are better too.
+*   Long labels are no longer cut off with "...": they get a little smaller or go on two lines.
+*   Arabic and Urdu sentences read in the right order.
+*   The Android app (1.0.1) and the Windows program changed; the Linux and Mac programs get the new texts with their next build.
+
 ### 22 December 2026 (evening): the Android app gets its permanent Google Play identity
 
 *   **Uninstall the old app once:** the Android app now has its permanent identity for Google Play and its own signature, so Android treats it as a new app. It installs next to the old "Omni Control" instead of updating it. After the new one works, uninstall the old one. Saved computers and passwords do not move over: sign in with your account, or connect once more with the QR code or the password.
