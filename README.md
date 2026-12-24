@@ -1,5 +1,7 @@
 # Omni Control
 
+**Website: [omnicontrol.app](https://omnicontrol.app)** | **Google Play:** coming soon
+
 Omni Control is a remote management application that lets you control and monitor your computer directly from your phone.
 
 ## Download
@@ -24,7 +26,8 @@ Install the app on your phone and the program on your computer, then connect wit
 *   **Remote Screen & Touchpad:** watch your computer's screen live with zoom and the mouse pointer, tap the picture to click there, or use the phone as a touchpad (two-finger scroll and right click, hold to drag).
 *   **Keyboard:** type in any language, emoji included, and send common shortcuts.
 *   **Media Controls:** play, pause and skip in your media players.
-*   **Files and Apps:** browse the computer's folders, send files both ways, open apps and pinned shortcuts.
+*   **Files and Apps:** browse the computer's folders, send files both ways, schedule file tasks, open apps and pinned shortcuts.
+*   **Several Computers:** keep all your computers in one list and switch between them.
 
 ## Running on Linux
 
@@ -59,6 +62,34 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 *   **Mobile:** Android (APK provided), iPhone (beta, installed with Sideloadly).
 
 ## What's new
+
+### 23 December 2026: everything in 22 languages
+
+*   **All texts in all 22 languages:** the account, tour, themes, files and scheduled task windows used to be in English in 20 of them. Many older words are better too.
+*   Long labels are no longer cut off with "...": they get a little smaller or go on two lines.
+*   Arabic and Urdu sentences read in the right order.
+*   The Android app (1.0.1) and the Windows program changed; the Linux and Mac programs get the new texts with their next build.
+
+### 22 December 2026 (evening): the Android app gets its permanent Google Play identity
+
+*   **Uninstall the old app once:** the Android app now has its permanent identity for Google Play and its own signature, so Android treats it as a new app. It installs next to the old "Omni Control" instead of updating it. After the new one works, uninstall the old one. Saved computers and passwords do not move over: sign in with your account, or connect once more with the QR code or the password.
+*   **Delete account:** the account window has a "Delete account" button. After your password it deletes the account and its list of computers and phones for good.
+*   Fewer storage permissions: only old Android versions still ask for them.
+*   **Privacy policy:** Settings has a "Privacy policy" row that opens [omnicontrol.app/privacy.html](https://omnicontrol.app/privacy.html).
+*   Only the Android app changed in this update; the computer programs stay as they were this morning.
+
+### 22 December 2026
+
+*   **Direct internet connection:** away from home the phone and the PC now talk to each other directly. The server only helps them find each other, and carries the connection on networks where a direct link is impossible. Files over a direct link have no size limit; through the server a file can be up to 50 MB and screen sharing up to 10 minutes a day (Settings > Quota shows this).
+*   **Running tasks in a bubble:** files being sent or downloaded, virus scans and updates on the PC show in a small bubble at the top of the phone screen, and a scan's result always arrives. Virus scan now also works on Linux and Mac when ClamAV is installed.
+*   **Scheduled file tasks:** when a download finishes on the PC, or at a time you choose, files go to the phone or to another folder by themselves (File transfer > Scheduled tasks).
+*   **New folder browser:** sizes, dates and free disk space, with a new look.
+*   **Several monitors:** a button in screen share switches between the PC's monitors.
+*   **Themes:** ten ready-made color themes, and "PC colors", which follows the computer's own colors.
+*   **My devices:** switch between your computers with one tap, rename or forget them, and see which phones may use a computer.
+*   **Computer program:** ready-made themes for its window, the phone app's colors can be picked on the computer (Settings > Phone color), and resetting the trusted devices asks for confirmation first.
+*   The Windows, Linux and Mac (Intel) programs and the Android app are built from the newest code. The Mac (Apple chip) and iPhone files are one day older: they have the big update, but not the computer program changes in the point above.
+*   Use the new phone app together with the new computer program; with an older one some of these do not appear.
 
 ### 20 December 2026
 
