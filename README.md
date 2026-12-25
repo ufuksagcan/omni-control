@@ -66,7 +66,8 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 ### 25 December 2026: the Linux program catches up
 
 *   **Linux:** OmniControl-linux-x64.tar.gz is rebuilt from the newest code, so the Linux program now has all its texts in all 22 languages too, like the Windows program. Tested on Ubuntu 22.04 with Xorg and on Ubuntu 24.04 with Sway.
-*   The other files did not change. The Mac programs get the new texts with their next build.
+*   **Linux, your own phones:** when a phone signed in to the same account wants to connect for the first time, the program now says that a user on your account was found, shows the phone's name and asks before letting it in. Other phones get the usual question.
+*   The Mac programs get both with their next build.
 
 ### 23 December 2026: everything in 22 languages
 
