@@ -63,12 +63,17 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 
 ## What's new
 
+### 25 December 2026: the Linux program catches up
+
+*   **Linux:** OmniControl-linux-x64.tar.gz is rebuilt from the newest code, so the Linux program now has all its texts in all 22 languages too, like the Windows program. Tested on Ubuntu 22.04 with Xorg and on Ubuntu 24.04 with Sway.
+*   The other files did not change. The Mac programs get the new texts with their next build.
+
 ### 23 December 2026: everything in 22 languages
 
 *   **All texts in all 22 languages:** the account, tour, themes, files and scheduled task windows used to be in English in 20 of them. Many older words are better too.
 *   Long labels are no longer cut off with "...": they get a little smaller or go on two lines.
 *   Arabic and Urdu sentences read in the right order.
-*   The Android app (1.0.1) and the Windows program changed; the Linux and Mac programs get the new texts with their next build.
+*   The Android app (1.0.1) and the Windows program changed; the Linux program got the new texts on 25 December, the Mac programs get them with their next build.
 
 ### 22 December 2026 (evening): the Android app gets its permanent Google Play identity
 
