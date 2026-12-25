@@ -72,6 +72,7 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 *   **Website button:** Settings has a Website button that opens [omnicontrol.app](https://omnicontrol.app).
 *   **Shut down, restart or sleep after a set time (Linux):** pick a time on the phone; the computer counts down and shows the time left. Needs the next version of the phone app.
 *   **Open programs (Linux):** the shortcuts of programs that are open light up on the phone, and a second tap asks whether to close the program. It is asked to close as with its X button, never ended by force. Not on GNOME's and KDE's Wayland sessions. Needs the next version of the phone app.
+*   **Arabic and Urdu (Linux):** the PIN's digits in the program's window now read left to right.
 *   **Linux:** the program now has all its texts in all 22 languages, like the Windows program. Tested on Ubuntu 22.04 with Xorg and on Ubuntu 24.04 with Sway.
 *   The phone app did not change. The Mac programs get all of this with their next build.
 
