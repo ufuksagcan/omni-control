@@ -68,6 +68,8 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 *   **Your own phones:** when a phone signed in to the same account wants to connect for the first time, the program now says that a user on your account was found, shows the phone's name and asks before letting it in. Other phones get the usual question.
 *   **Dark and light:** switching between dark and light in the program's window brings back the colors you picked yourself, instead of the default ones.
 *   **Phone color:** when you pick the phone's color on the computer, "applied" now appears only once the phone has taken it.
+*   **Screen sharing (Windows):** the phone no longer shows a message at the bottom once the picture is connected; it shows one only when it can't connect. The note about the minutes left, shown when sharing opens over the server, goes away with the next phone app.
+*   **Website button (Windows):** Settings has a Website button that opens [omnicontrol.app](https://omnicontrol.app).
 *   **Linux:** the program now has all its texts in all 22 languages, like the Windows program. Tested on Ubuntu 22.04 with Xorg and on Ubuntu 24.04 with Sway.
 *   The phone app did not change. The Mac programs get all of this with their next build.
 
