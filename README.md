@@ -1,6 +1,6 @@
 # Omni Control
 
-**Website: [omnicontrol.app](https://omnicontrol.app)** | **Google Play:** coming soon
+**Website: [omnicontrol.app](https://omnicontrol.app)** | **[Microsoft Store](https://apps.microsoft.com/detail/9NLVC5BNTZM2)** | **Google Play:** coming soon
 
 Omni Control is a remote management application that lets you control and monitor your computer directly from your phone.
 
@@ -10,12 +10,13 @@ Omni Control is a remote management application that lets you control and monito
 |---|---|
 | [OmniControl.apk](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl.apk) | Android phone |
 | [OmniControl.ipa](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl.ipa) | iPhone, iOS 15.5 or newer, **beta** (see "Installing on an iPhone" below) |
-| [OmniControl.exe](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl.exe) | Windows PC |
+| [Microsoft Store](https://apps.microsoft.com/detail/9NLVC5BNTZM2) | Windows PC, **recommended** |
+| [OmniControl.exe](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl.exe) | Windows PC, as a single file without the Store |
 | [OmniControl-linux-x64.tar.gz](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl-linux-x64.tar.gz) | Linux PC: Ubuntu 22.04 or newer, Linux Mint 21 or newer, Debian 12, Pardus 23, Arch Linux and systems built on it (Garuda, Manjaro...) |
 | [OmniControl-mac-AppleSilicon.zip](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl-mac-AppleSilicon.zip) | Mac with an Apple chip (M1, M2, M3...), **beta** |
 | [OmniControl-mac-Intel.zip](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl-mac-Intel.zip) | Mac with an Intel processor, **beta** |
 
-Clicking a file name downloads it.
+Clicking a file name downloads it; the Microsoft Store link opens the program's Store page.
 
 Install the app on your phone and the program on your computer, then connect with the QR code or the password the computer shows.
 
@@ -62,6 +63,10 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 *   **Mobile:** Android (APK provided), iPhone (beta, installed with Sideloadly).
 
 ## What's new
+
+### 26 December 2026: on the Microsoft Store
+
+*   The Windows program can now be installed from the [Microsoft Store](https://apps.microsoft.com/detail/9NLVC5BNTZM2). OmniControl.exe stays here for those who prefer a single file.
 
 ### 25 December 2026: small fixes in the Windows and Linux programs
 
