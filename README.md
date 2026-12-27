@@ -64,6 +64,16 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 
 ## What's new
 
+### 27 December 2026: connects right away, Windows and Linux
+
+*   **Quicker over the internet:** the computer now answers the phone at once instead of first opening a second connection, which could take 10 to 20 seconds on a slow network.
+*   **No more drops after about 30 seconds:** a phone whose answers arrive slowly, for example on mobile data, is no longer taken for gone.
+*   **Your own phones connect without a question:** a phone signed in to the same account as the computer is let in at once. Other phones are still asked about, and so is a phone you told the computer to forget.
+*   **Screen sharing:** more pictures a second, and on a slow Wi-Fi the picture fits the connection too.
+*   **Open programs (Windows):** shortcuts to Steam, Steam games, store apps, folders and documents now show as open too. Needs the next version of the phone app.
+*   **PC colors:** the phone's "PC colors" now takes the colors of the Omni Control window.
+*   Works with the phone app you already have. The Mac programs get this with their next build.
+
 ### 27 December 2026: smoother screen sharing on slow internet, Windows and Linux
 
 *   **More pictures a second, almost no delay:** over the internet, the picture is now made to fit the speed of your connection. On an imitated 2 Mbit/s connection a moving screen went from 3 to 13 pictures a second, and the delay from 3 seconds to 0.1. While the screen moves the picture can be less sharp on slow connections; it turns sharp as soon as the screen stands still.
