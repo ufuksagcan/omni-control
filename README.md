@@ -64,6 +64,12 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 
 ## What's new
 
+### 27 December 2026: smoother screen sharing on slow internet, Windows and Linux
+
+*   **More pictures a second, almost no delay:** over the internet, the picture is now made to fit the speed of your connection. On an imitated 2 Mbit/s connection a moving screen went from 3 to 13 pictures a second, and the delay from 3 seconds to 0.1. While the screen moves the picture can be less sharp on slow connections; it turns sharp as soon as the screen stands still.
+*   **Settings** has a Phone app button that opens the phone app's page.
+*   Works with the phone app you already have. The Mac programs get this with their next build.
+
 ### 27 December 2026: steadier internet connection, Windows and Linux
 
 *   **No more drops when the phone is quiet:** over the internet, the program used to hang up after a minute without a word from the phone, for example with the app in the background. It now stays connected.
