@@ -64,6 +64,14 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 
 ## What's new
 
+### 27 December 2026: steadier internet connection, Windows and Linux
+
+*   **No more drops when the phone is quiet:** over the internet, the program used to hang up after a minute without a word from the phone, for example with the app in the background. It now stays connected.
+*   **Quicker over the internet:** if a phone was connected in the last day, the program looks for it every 5 seconds instead of every 20.
+*   **Asked only once:** a phone you allowed on Wi-Fi is not asked about again when it first comes over the internet.
+*   **Password boxes:** the Windows program's password boxes show one eye button, not two.
+*   Works with the phone app you already have. The Mac programs get this with their next build.
+
 ### 26 December 2026: on the Microsoft Store
 
 *   The Windows program can now be installed from the [Microsoft Store](https://apps.microsoft.com/detail/9NLVC5BNTZM2). OmniControl.exe stays here for those who prefer a single file.
