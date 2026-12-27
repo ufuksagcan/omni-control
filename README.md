@@ -1,6 +1,6 @@
 # Omni Control
 
-**Website: [omnicontrol.app](https://omnicontrol.app)** | **Google Play:** coming soon
+**Website: [omnicontrol.app](https://omnicontrol.app)** | **[Microsoft Store](https://apps.microsoft.com/detail/9NLVC5BNTZM2)** | **Google Play:** coming soon
 
 Omni Control is a remote management application that lets you control and monitor your computer directly from your phone.
 
@@ -8,14 +8,15 @@ Omni Control is a remote management application that lets you control and monito
 
 | File | Install on |
 |---|---|
-| [OmniControl.apk](https://github.com/ufuksagcan/omni-control/releases/latest/download/OmniControl.apk) | Android phone |
-| [OmniControl.ipa](https://github.com/ufuksagcan/omni-control/releases/latest/download/OmniControl.ipa) | iPhone, iOS 15.5 or newer, **beta** (see "Installing on an iPhone" below) |
-| [OmniControl.exe](https://github.com/ufuksagcan/omni-control/releases/latest/download/OmniControl.exe) | Windows PC |
-| [OmniControl-linux-x64.tar.gz](https://github.com/ufuksagcan/omni-control/releases/latest/download/OmniControl-linux-x64.tar.gz) | Linux PC: Ubuntu 22.04 or newer, Linux Mint 21 or newer, Debian 12, Pardus 23, Arch Linux and systems built on it (Garuda, Manjaro...) |
-| [OmniControl-mac-AppleSilicon.zip](https://github.com/ufuksagcan/omni-control/releases/latest/download/OmniControl-mac-AppleSilicon.zip) | Mac with an Apple chip (M1, M2, M3...), **beta** |
-| [OmniControl-mac-Intel.zip](https://github.com/ufuksagcan/omni-control/releases/latest/download/OmniControl-mac-Intel.zip) | Mac with an Intel processor, **beta** |
+| [OmniControl.apk](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl.apk) | Android phone |
+| [OmniControl.ipa](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl.ipa) | iPhone, iOS 15.5 or newer, **beta** (see "Installing on an iPhone" below) |
+| [Microsoft Store](https://apps.microsoft.com/detail/9NLVC5BNTZM2) | Windows PC, **recommended** |
+| [OmniControl.exe](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl.exe) | Windows PC, as a single file without the Store |
+| [OmniControl-linux-x64.tar.gz](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl-linux-x64.tar.gz) | Linux PC: Ubuntu 22.04 or newer, Linux Mint 21 or newer, Debian 12, Pardus 23, Arch Linux and systems built on it (Garuda, Manjaro...) |
+| [OmniControl-mac-AppleSilicon.zip](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl-mac-AppleSilicon.zip) | Mac with an Apple chip (M1, M2, M3...), **beta** |
+| [OmniControl-mac-Intel.zip](https://github.com/ufuksagcan/omni-control/raw/main/OmniControl-mac-Intel.zip) | Mac with an Intel processor, **beta** |
 
-Clicking a file name downloads it from the newest release. All versions are on the [Releases page](https://github.com/ufuksagcan/omni-control/releases).
+Clicking a file name downloads it; the Microsoft Store link opens the program's Store page.
 
 Install the app on your phone and the program on your computer, then connect with the QR code or the password the computer shows.
 
@@ -63,12 +64,53 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 
 ## What's new
 
+### 27 December 2026: connects right away, Windows and Linux
+
+*   **Quicker over the internet:** the computer now answers the phone at once instead of first opening a second connection, which could take 10 to 20 seconds on a slow network.
+*   **No more drops after about 30 seconds:** a phone whose answers arrive slowly, for example on mobile data, is no longer taken for gone.
+*   **Your own phones connect without a question:** a phone signed in to the same account as the computer is let in at once. Other phones are still asked about, and so is a phone you told the computer to forget.
+*   **Screen sharing:** more pictures a second, and on a slow Wi-Fi the picture fits the connection too.
+*   **Open programs (Windows):** shortcuts to Steam, Steam games, store apps, folders and documents now show as open too. Needs the next version of the phone app.
+*   **PC colors:** the phone's "PC colors" now takes the colors of the Omni Control window.
+*   Works with the phone app you already have. The Mac programs get this with their next build.
+
+### 27 December 2026: smoother screen sharing on slow internet, Windows and Linux
+
+*   **More pictures a second, almost no delay:** over the internet, the picture is now made to fit the speed of your connection. On an imitated 2 Mbit/s connection a moving screen went from 3 to 13 pictures a second, and the delay from 3 seconds to 0.1. While the screen moves the picture can be less sharp on slow connections; it turns sharp as soon as the screen stands still.
+*   **Settings** has a Phone app button that opens the phone app's page.
+*   Works with the phone app you already have. The Mac programs get this with their next build.
+
+### 27 December 2026: steadier internet connection, Windows and Linux
+
+*   **No more drops when the phone is quiet:** over the internet, the program used to hang up after a minute without a word from the phone, for example with the app in the background. It now stays connected.
+*   **Quicker over the internet:** if a phone was connected in the last day, the program looks for it every 5 seconds instead of every 20.
+*   **Asked only once:** a phone you allowed on Wi-Fi is not asked about again when it first comes over the internet.
+*   **Password boxes:** the Windows program's password boxes show one eye button, not two.
+*   Works with the phone app you already have. The Mac programs get this with their next build.
+
+### 26 December 2026: on the Microsoft Store
+
+*   The Windows program can now be installed from the [Microsoft Store](https://apps.microsoft.com/detail/9NLVC5BNTZM2). OmniControl.exe stays here for those who prefer a single file.
+
+### 25 December 2026: small fixes in the Windows and Linux programs
+
+*   **Your own phones:** when a phone signed in to the same account wants to connect for the first time, the program now says that a user on your account was found, shows the phone's name and asks before letting it in. Other phones get the usual question.
+*   **Dark and light:** switching between dark and light in the program's window brings back the colors you picked yourself, instead of the default ones.
+*   **Phone color:** when you pick the phone's color on the computer, "applied" now appears only once the phone has taken it.
+*   **Screen sharing:** the phone no longer shows a message at the bottom once the picture is connected; it shows one only when it can't connect. The note about the minutes left, shown when sharing opens over the server, goes away with the next phone app.
+*   **Website button:** Settings has a Website button that opens [omnicontrol.app](https://omnicontrol.app).
+*   **Shut down, restart or sleep after a set time:** pick a time on the phone; the computer counts down and shows the time left. Needs the next version of the phone app.
+*   **Open programs:** the shortcuts of programs that are open light up on the phone, and a second tap asks whether to close the program. It is asked to close as with its X button, never ended by force. Not on GNOME's and KDE's Wayland sessions. Needs the next version of the phone app.
+*   **Arabic and Urdu:** the PIN's digits in the program's window now read left to right.
+*   **Linux:** the program now has all its texts in all 22 languages, like the Windows program. Tested on Ubuntu 22.04 with Xorg and on Ubuntu 24.04 with Sway.
+*   The phone app did not change. The Mac programs get all of this with their next build.
+
 ### 23 December 2026: everything in 22 languages
 
 *   **All texts in all 22 languages:** the account, tour, themes, files and scheduled task windows used to be in English in 20 of them. Many older words are better too.
 *   Long labels are no longer cut off with "...": they get a little smaller or go on two lines.
 *   Arabic and Urdu sentences read in the right order.
-*   The Android app (1.0.1) and the Windows program changed; the Linux and Mac programs get the new texts with their next build.
+*   The Android app (1.0.1) and the Windows program changed; the Linux program got the new texts on 25 December, the Mac programs get them with their next build.
 
 ### 22 December 2026 (evening): the Android app gets its permanent Google Play identity
 
