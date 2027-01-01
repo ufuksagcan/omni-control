@@ -64,6 +64,12 @@ With a free Apple ID the app stops opening after 7 days; install it again the sa
 
 ## What's new
 
+### 1 January 2027: Mac and iPhone catch up
+
+*   **Mac (beta), Apple chip and Intel:** the programs now have everything the Windows and Linux programs got up to 27 December: quicker and steadier connections over the internet, smoother screen sharing on slow networks, and your own phones connect without a question. They pass the automatic tests on macOS 15 and macOS 26; nobody has tried them on a real Mac yet.
+*   **iPhone (beta):** the app is now version 1.0.2 and has its texts in 22 languages. Connecting over the internet still does not work on iPhone.
+*   The Windows, Linux and Android files did not change.
+
 ### 27 December 2026: connects right away, Windows and Linux
 
 *   **Quicker over the internet:** the computer now answers the phone at once instead of first opening a second connection, which could take 10 to 20 seconds on a slow network.
